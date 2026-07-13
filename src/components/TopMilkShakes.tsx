@@ -4,6 +4,7 @@ import mochaShakeImage from '../assets/mocha-shake.jpg';
 import lavenderShakeImage from '../assets/lavender-shake.jpg';
 import caramelShakeImage from '../assets/caramel-shake.jpg';
 
+
 interface Shake {
   name: string;
   price: string;
@@ -29,13 +30,7 @@ const SHAKES: Shake[] = [
     price: '$20.00',
     likes: 30,
     image: caramelShakeImage,
-  },
-  {
-    name: 'Vanilla Shake',
-    price: '$20.00',
-    likes: 30,
-    image: vanillaShakeImage,
-  },
+  }
 ];
 
 function ShakeCard({ name, price, likes, image }: Shake) {
