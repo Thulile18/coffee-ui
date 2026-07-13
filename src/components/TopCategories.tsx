@@ -1,7 +1,7 @@
 import SectionHeading from './SectionHeading';
 import './TopCategories.css';
-import mochaImage from '../assets/mocha.jpg';
-import americanoImage from '../assets/americano.jpg';
+import mochaImage from '../assets/coffee-mocha.jpg';
+import americanoImage from '../assets/expresso -americano.jpg';
 import cappuccinoImage from '../assets/cappuccino.jpg';
 
 interface Category {
