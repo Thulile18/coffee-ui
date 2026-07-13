@@ -3,7 +3,6 @@ import './TopMilkShakes.css';
 import mochaShakeImage from '../assets/mocha-shake.jpg';
 import lavenderShakeImage from '../assets/lavender-shake.jpg';
 import caramelShakeImage from '../assets/caramel-shake.jpg';
-import vanillaShakeImage from '../assets/vanilla-shake.jpg';
 
 interface Shake {
   name: string;
