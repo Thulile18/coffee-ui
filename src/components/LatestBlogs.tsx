@@ -1,8 +1,8 @@
 import SectionHeading from './SectionHeading';
 import './LatestBlogs.css';
-import blogImage1 from '../assets/blog-1.jpg';
-import blogImage2 from '../assets/blog-2.jpg';
-import blogImage3 from '../assets/blog-3.jpg';
+import blogImage1 from '../assets/blog1.jpg';
+import blogImage2 from '../assets/blog2.jpg';
+import blogImage3 from '../assets/blog3.jpg';
 
 interface Blog {
   author: string;
