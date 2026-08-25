@@ -1,5 +1,15 @@
 Lofty Solutions — Coffee Shop Landing Page
 
+Project Image:
+
+
+
+
+<img width="1915" height="933" alt="Coffee " src="https://github.com/user-attachments/assets/3e0bc584-5d5b-4b1a-88e1-280e9c7aa575" />
+
+
+
+
 Built with: React 19 | TypeScript | Vite | Component-Scoped Plain CSS | MIT License
 
 A front-end implementation of the Lofty Solutions coffee shop UI design, built as a fully responsive landing page optimized across mobile, tablet, and desktop viewports.
