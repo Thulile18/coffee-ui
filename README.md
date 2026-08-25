@@ -21,18 +21,24 @@ Key Objectives:
 
  Folder Structure
 
-coffee-ui
-├── public
-├── src
-├── components/ (Header, Hero, TopCategories, TopMilkShakes, LatestBlogs, Footer)
-├── assets
-├── App.tsx
-├── index.css
-└── main.tsx
-├── index.html
-├── package.json
-├── tsconfig.json
-└── README.md
+public/ — Static asset directory for raw files like manifests, icons and robots.txt.
+src/ — Core application source directory hosting all runtime code.
+src/assets/ — Asset repository split into vector icons and raster image assets.
+src/components/ — Shared, stateless atomic user interface elements used across multiple layouts.
+src/features/ — Domain-driven modules containing component logic separated by business concern.
+src/features/blogs/ — Isolated blog module housing components and domain-specific data types.
+src/features/categories/ — Category selection domain managing product group filtering and layouts.
+src/features/home/ — Landing page domain containing high-impact promotional view components.
+src/features/milkshakes/ — Specialty beverage domain containing specific component views and logic.
+src/ui/ — Global structural layout components that wrap application views consistently.
+src/App.tsx — Root component responsible for high-level structure and provider orchestration.
+src/index.css — Global style definitions, design tokens and CSS framework initializers.
+src/main.tsx — Application entry point handles DOM target selection and hydration bootstrapping.
+.gitignore — Source control configuration preventing lockfiles, build artifacts and secrets leakage.
+index.html — Single-page application entry template containing the root viewport mount node.
+package.json — Manifest declaration mapping dependency trees, project metadata and automation scripts.
+README.md — Technical documentation detailing system requirements, installation and deployment steps.
+tsconfig.json — Static analysis configuration mapping compilation boundaries and type constraints.
 
 Features
 
@@ -74,6 +80,11 @@ Place local images inside the src/assets/ folder. Refer to the project files for
 3. Commit your Changes: git commit -m 'Add some AmazingFeature'
 4. Push to the Branch: git push origin feature/AmazingFeature
 5. Open a Pull Request
+
+Add Ons:
+
+Youtube, Google and Github
+
 
  License
 
