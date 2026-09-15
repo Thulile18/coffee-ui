@@ -1,13 +1,8 @@
 Lofty Solutions — Coffee Shop Landing Page
 
-Project Image:
+Project Socialify:
 
-
-
-
-<img width="1915" height="933" alt="Coffee " src="https://github.com/user-attachments/assets/3e0bc584-5d5b-4b1a-88e1-280e9c7aa575" />
-
-
+<img src="https://socialify.git.ci/Thulile18/coffee-ui/image?language=1&owner=1&name=1&stargazers=1&theme=Light" alt="coffee-ui" width="640" height="320" />
 
 
 Built with: React 19 | TypeScript | Vite | Component-Scoped Plain CSS | MIT License
